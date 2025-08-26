@@ -1,0 +1,8 @@
+﻿  intel_driver.cpp
+  kdmapper.cpp
+  main.cpp
+  portable_executable.cpp
+  service.cpp
+  utils.cpp
+  Generating Code...
+  kdmapper.vcxproj -> D:\Young Rider\UnrealKernal\kdmapper-master\x64\Debug\kdmapper_Debug.exe
